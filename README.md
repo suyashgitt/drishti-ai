@@ -22,3 +22,9 @@ Run python tests/test_tree.py from this folder. For browser tests, install Pytho
 From the project folder run `python -m unittest discover -s tests`, then `python tests/browser_checks.py` and `python tests/offline_checks.py` with Playwright Chromium installed. These checks cover validated trees, controlled provider responses and timeouts, teacher review, invalid imports, offline sharing, recordings in both languages, a 63-node tree, and rapid file selection. The original sample retains its practice prompt and narration after export and import. Custom lessons with nonnumeric labels may require an installed speech voice or a screen reader.
 
 Real-model transcription accuracy on permitted course diagrams and a blind or low-vision learner's independent use of the app are still to be measured. Firefox navigation, editing and decoding both path recordings were checked. Its actual sound output needs a device check.
+
+## Try the path and depth exercise
+
+For the full project, including tests and pilot materials, extract Drishti-Round2.zip. Open Drishti.html, navigate left and then right, and check your depth answer. Instructor mode lets you select a uniquely labelled practice target, or choose Explore only. The selected target travels with the reviewed JSON. Feedback is available in English and Telugu as a live text announcement. Spoken feedback for new sentences depends on a matching device voice. The original bilingual node and path recordings remain embedded.
+
+The pilot folder contains two original course-aligned lessons, equivalent English and Telugu text conditions, a facilitator procedure and answer keys. No personal data are collected by the app.
