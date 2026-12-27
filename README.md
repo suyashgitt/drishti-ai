@@ -28,3 +28,7 @@ Real-model transcription accuracy on permitted course diagrams and a blind or lo
 For the full project, including tests and pilot materials, extract Drishti-Round2.zip. Open Drishti.html, navigate left and then right, and check your depth answer. Instructor mode lets you select a uniquely labelled practice target, or choose Explore only. The selected target travels with the reviewed JSON. Feedback is available in English and Telugu as a live text announcement. Spoken feedback for new sentences depends on a matching device voice. The original bilingual node and path recordings remain embedded.
 
 The pilot folder contains two original course-aligned lessons, equivalent English and Telugu text conditions, a facilitator procedure and answer keys. No personal data are collected by the app.
+
+## Textbook demonstration for reviewers
+
+Open Drishti.html → Instructor → Open saved AI draft for review. Compare the draft with Pat Morin’s *Open Data Structures*, Figure 6.5, confirm review, then use the lesson. Switch to Telugu and try finding node 6 and its depth. The complete archive includes the attributed source figure, JSON and a repeatable keyboard access check in the course folder. The saved example runs offline. Live draft generation on a new image requires the instructor server and an API credential.
